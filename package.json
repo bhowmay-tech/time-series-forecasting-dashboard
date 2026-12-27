@@ -1,0 +1,17 @@
+{
+  "name": "time-series-forecasting-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Holt exponential smoothing, linear trend, SMA/EMA, z-score anomaly detection, and RMSE/MAPE backtest.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/time-series-forecasting-dashboard.git"
+  }
+}

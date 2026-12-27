@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { forecast, SAMPLE_SERIES } from '../src/engine.mjs';
+test('generates multi-step forecast and detects spike anomaly', () => { const r = forecast(SAMPLE_SERIES, 5); assert.equal(r.forecast.length, 5); assert.ok(r.anomalies.some((a) => a.value === 240)); });
